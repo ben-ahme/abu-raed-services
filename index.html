@@ -4,6 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>أبو رائد للخدمات | إنجاز المعاملات الحكومية والتجارية بالسعودية</title>
+    <meta name="description" content="خدمات تعقيب إلكترونية للأفراد والمنشآت عبر المنصات السعودية الرسمية (قوى، مدد، التأمينات، أبشر، مقيم، بلدي، المركز السعودي للأعمال، ناجز، إيجار، مساند وغيرها) بأمان وموثوقية.">
+
+    <!-- Open Graph & Social Sharing Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:site_name" content="أبو رائد للخدمات">
+    <meta property="og:title" content="أبو رائد للخدمات | إنجاز المعاملات الحكومية والتجارية بالسعودية">
+    <meta property="og:description" content="خدمات تعقيب إلكترونية للأفراد والمنشآت عبر المنصات السعودية الرسمية (قوى، مدد، التأمينات، أبشر، مقيم، بلدي، المركز السعودي للأعمال، ناجز، إيجار، مساند وغيرها) بأمان وموثوقية.">
+    <meta property="og:url" content="https://ben-ahme.github.io/abu-raed-services/">
+    <meta property="og:image" content="https://ben-ahme.github.io/abu-raed-services/og-banner.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter / Link Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="أبو رائد للخدمات | إنجاز المعاملات الحكومية والتجارية بالسعودية">
+    <meta name="twitter:description" content="إنجاز معاملات الأفراد والمنشآت عبر المنصات السعودية الرسمية بأمان ووضوح.">
+    <meta name="twitter:image" content="https://ben-ahme.github.io/abu-raed-services/og-banner.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -429,7 +449,7 @@
         </div>
     </section>
 
-    <!-- Footer (With Owner Login Positioned on Far Right Away from WhatsApp Button) -->
+    <!-- Footer (With Owner Login on Far Right & Developer Credit with WhatsApp Link) -->
     <footer class="bg-navy-950 text-slate-300 pt-12 pb-20 sm:pb-10 border-t-4 border-gold-500">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
@@ -476,21 +496,21 @@
                 </div>
             </div>
 
-            <!-- Bottom Bar: Owner Login placed on the Right, away from bottom-left floating WhatsApp button -->
-            <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
-                <div class="flex items-center gap-3">
+            <!-- Bottom Bar -->
+            <div class="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 text-xs text-slate-400">
+                <div class="flex flex-wrap items-center gap-2.5">
                     <button onclick="openOwnerLogin()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-900 border border-white/10 text-slate-300 hover:text-gold-400 hover:border-gold-500/40 transition-colors" title="دخول المالك">
                         <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
                         <span>دخول الإدارة</span>
                     </button>
                     <span>© 2026 أبو رائد للخدمات - جميع الحقوق محفوظة.</span>
-                    <span class="text-slate-500">•</span>
-<span class="text-slate-300">
-    تصميم وتطوير: <strong class="text-gold-400 font-bold">المهندس: أحمد فتحي</strong>
-    <a href="https://wa.me/967730742315" target="_blank" rel="noopener noreferrer" dir="ltr" class="mr-1.5 text-emerald-400 hover:text-emerald-300 font-bold underline">
-        +967 730 742 315
-    </a>
-</span>
+                    <span class="text-slate-600">•</span>
+                    <span class="text-slate-300">
+                        تصميم وتطوير: <strong class="text-gold-400 font-bold">المهندس أحمد فتحي</strong>
+                        <a href="https://wa.me/967730742315" target="_blank" rel="noopener noreferrer" dir="ltr" class="mr-1.5 text-emerald-400 hover:text-emerald-300 font-bold underline">
+                            +967 730 742 315
+                        </a>
+                    </span>
                 </div>
                 <div class="text-slate-500">
                     <span>نلتزم بأعلى معايير الخصوصية وحماية بيانات العملاء.</span>
@@ -523,7 +543,7 @@
         </div>
     </div>
 
-    <!-- Owner Password Gate Modal (No Hint Displayed, Accepts Strong Passwords) -->
+    <!-- Owner Password Gate Modal -->
     <div id="ownerLoginModal" class="hidden fixed inset-0 z-50 bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-sm w-full p-6 sm:p-7 shadow-2xl border border-gold-200">
             <div class="flex items-center justify-between mb-4">
@@ -552,7 +572,7 @@
         </div>
     </div>
 
-    <!-- Admin Control Panel Modal (Protected) -->
+    <!-- Admin Control Panel Modal -->
     <div id="adminModal" class="hidden fixed inset-0 z-50 bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 overflow-y-auto">
         <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] flex flex-col shadow-2xl border border-gold-200 overflow-hidden my-auto">
             <!-- Admin Header -->
@@ -596,7 +616,6 @@
                 <!-- Tab 2: Add Platform / Service -->
                 <div id="adminTab-manage" class="hidden space-y-6">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <!-- Add New Platform Form -->
                         <div class="bg-ivory p-5 rounded-2xl border border-gold-200">
                             <h4 class="font-extrabold text-navy-900 text-base mb-3 flex items-center gap-2">
                                 <span class="w-6 h-6 rounded-full bg-navy-900 text-gold-400 text-xs flex items-center justify-center">+</span>
@@ -623,7 +642,6 @@
                             </form>
                         </div>
 
-                        <!-- Add New Service Form -->
                         <div class="bg-ivory p-5 rounded-2xl border border-gold-200">
                             <h4 class="font-extrabold text-navy-900 text-base mb-3 flex items-center gap-2">
                                 <span class="w-6 h-6 rounded-full bg-gold-500 text-navy-950 text-xs flex items-center justify-center">+</span>
@@ -643,7 +661,6 @@
                         </div>
                     </div>
 
-                    <!-- Existing Platforms Management List -->
                     <div class="border-t border-slate-200 pt-5">
                         <div class="flex items-center justify-between mb-3">
                             <h4 class="font-extrabold text-navy-900 text-sm">المنصات والخدمات الحالية في الموقع</h4>
@@ -681,9 +698,6 @@
     </div>
 
     <script>
-        // ==========================================
-        // 1. Default Platforms & Services Data
-        // ==========================================
         const DEFAULT_PLATFORMS = [
             {
                 id: 'qiwa',
@@ -839,9 +853,6 @@
             }
         ];
 
-        // ==========================================
-        // 2. State & Password Storage
-        // ==========================================
         const WHATSAPP_NUMBER = '966574239301';
         const DEFAULT_OWNER_PASSWORD = 'Admin@2026';
 
@@ -860,9 +871,6 @@
             updateAdminBadge();
         }
 
-        // ==========================================
-        // 3. Top Quick Platform Navigator & Synced Search
-        // ==========================================
         function toggleQuickPlatforms() {
             const dropdown = document.getElementById('quickPlatformsDropdown');
             const chevron = document.getElementById('quickNavChevron');
@@ -948,9 +956,6 @@
             renderPlatforms();
         }
 
-        // ==========================================
-        // 4. Render Platforms Grid & Dropdowns
-        // ==========================================
         function setCategoryFilter(cat) {
             activeCategory = cat;
             document.querySelectorAll('.cat-tab').forEach(btn => {
@@ -1094,9 +1099,6 @@
             setTimeout(() => document.getElementById('customServiceInput').focus(), 500);
         }
 
-        // ==========================================
-        // 5. Order Submission & Structured WhatsApp Message
-        // ==========================================
         function handleOrderSubmit(e) {
             e.preventDefault();
 
@@ -1135,7 +1137,6 @@
             ordersData.unshift(newOrder);
             saveOrders();
 
-            // Highly Structured & Clean WhatsApp Message with Dividers
             const divider = `━━━━━━━━━━━━━━━━━━━━`;
             let waLines = [
                 `*طلب معاملة جديد — مكتب أبو رائد للخدمات*`,
@@ -1164,7 +1165,7 @@
             waLines.push(`_تم إرسال الطلب عبر الموقع الإلكتروني لمكتب أبو رائد للخدمات_`);
 
             const waMessage = waLines.join('\n');
-            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waUrlSafe(waMessage))}`;
+            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
 
             document.getElementById('modalOrderId').textContent = orderId;
             document.getElementById('modalOrderSummary').innerHTML = `
@@ -1180,17 +1181,10 @@
             updateServiceDropdown();
         }
 
-        function waUrlSafe(str) {
-            return str;
-        }
-
         function closeSuccessModal() {
             document.getElementById('orderSuccessModal').classList.add('hidden');
         }
 
-        // ==========================================
-        // 6. Owner Login & Admin Dashboard Controls
-        // ==========================================
         function openOwnerLogin() {
             document.getElementById('ownerPinInput').value = '';
             document.getElementById('ownerPinInput').type = 'password';
@@ -1398,9 +1392,6 @@
             e.target.reset();
         }
 
-        // ==========================================
-        // 7. Initialize App
-        // ==========================================
         document.addEventListener('DOMContentLoaded', () => {
             renderPlatforms();
             renderQuickPlatformsMenu();
